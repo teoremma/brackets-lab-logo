@@ -15,4 +15,4 @@
 *.snm
 *.vrb
 # PDF output (optional, uncomment if you want to ignore PDFs)
-*.pdf
+# *.pdf
